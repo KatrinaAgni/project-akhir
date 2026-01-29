@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['Helm', 'Montor', 'Orang']
+
+roboflow:
+  workspace: katrina-afgl0
+  project: deteksi-pelanggaran-4nzxs
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/katrina-afgl0/deteksi-pelanggaran-4nzxs/dataset/1
